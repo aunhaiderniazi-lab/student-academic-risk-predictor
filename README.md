@@ -32,10 +32,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## What I found hardest
-
-[Aun: 2-3 lines in your own words.]
-
 ## Author
 
 Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
