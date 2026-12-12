@@ -106,9 +106,9 @@ Usually Streamlit opens **http://localhost:8501**; `--server.port 8765` selects 
 - `README.md` - project + run + verification notes
 - `.gitignore` - local virtual environments, caches, generated artifacts
 
-## Reproduction checks
+## Notes
 
-No committed test suite. Verified `make_data`, `train`, 5-fold + holdout output, reproducibility, missing-value insertion, class balance + pipeline, direct predictions, **Streamlit AppTest** strong + at-risk scenarios, rendered metrics + plots, live browser rendering + Predict Risk, no app exception + no console error. Server startup + rendered readiness tested on **PowerShell + cmd + Bash** in a scratch venv; no repo data is changed.
+There is no committed test suite. The numbers above come from one seeded run (`random_state=42`); a different seed will move them a little.
 
 ## Author
 
