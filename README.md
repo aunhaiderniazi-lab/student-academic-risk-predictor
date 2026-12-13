@@ -113,3 +113,7 @@ There is no committed test suite. The numbers above come from one seeded run (`r
 ## Author
 
 Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
