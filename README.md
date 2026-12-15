@@ -6,6 +6,8 @@ The data is synthetic: 500 made-up students, generated in the code. I used synth
 
 Built for the Introduction to Data Science Lab (IET 3082), Foundation University Islamabad (FUSST).
 
+![Risk predictor with sample input values](docs/screenshot.png)
+
 ## What it does
 
 - Generates **500 privacy-safe synthetic students** in `make_data`; no real student records are read, uploaded, or stored.
